@@ -1,0 +1,9 @@
+{
+  "name": "coded-mabanee-copilot",
+  "private": true,
+  "type": "module",
+  "description": "CODED \u00d7 Mabanee \u00b7 Microsoft Copilot for Beginners workshop site (static, in public/) with a staff password on /staff.",
+  "dependencies": {
+    "@vercel/functions": "^3.10.4"
+  }
+}

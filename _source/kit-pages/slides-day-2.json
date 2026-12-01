@@ -1,0 +1,1286 @@
+[
+{
+"n": 1,
+"id": "cover2",
+"kind": "cover",
+"title": "Cover",
+"topic": "open",
+"kit": [
+"CODED × Mabanee",
+"Thursday 3 Dec",
+"09:00-15:00",
+"Microsoft Copilot for Beginners",
+"From information to a practical work solution",
+"Separate facts from assumptions in Excel, build a deck in the company template, turn a weekly task into a Copilot skill, then build your own Mini Project.",
+"Hilton Garden Inn, The Avenues",
+"Kuwait"
+],
+"chrome": [
+"Day",
+"of",
+"We start shortly",
+"Press → to begin",
+"Kuwait",
+"×"
+]
+},
+{
+"n": 2,
+"id": "outcomes2",
+"kind": "outcomes",
+"title": "Outcomes",
+"topic": "open",
+"kit": [
+"Tell a supported observation from an assumption in Excel.",
+"Create a six-slide deck from a reviewed document in the company template.",
+"Turn a weekly routine into a Copilot skill.",
+"Run the quality checklist before anything goes out.",
+"Complete one Mini Project with checked business outputs."
+],
+"chrome": [
+"Outcomes for today",
+"By the end of Day",
+"today",
+"you will be able to:"
+]
+},
+{
+"n": 3,
+"id": "road2",
+"kind": "road",
+"title": "Today's map",
+"topic": "open",
+"kit": [
+"From one task to a routine.",
+"Half of today is your own Mini Project.",
+"09:00-09:10",
+"Callback",
+"09:10-09:50",
+"Block 1 · Fact or assumption",
+"09:50-10:30",
+"Block 2 · PowerPoint",
+"10:40-11:20",
+"Block 3 · Skills and the checklist",
+"11:20-11:35",
+"Mini Project kickoff",
+"12:15-13:30",
+"Mini Project: build",
+"13:40-14:20",
+"Mini Project: refine, demonstrations and feedback",
+"14:20-14:35",
+"Next step and wrap",
+"14:35-14:45",
+"Post-MAP test",
+"14:45-15:00",
+"Final survey and close"
+],
+"chrome": [
+"The shape of Day",
+"The shape of the day"
+]
+},
+{
+"n": 4,
+"id": "c0rule",
+"kind": "rule",
+"title": "Yesterday's chart raised a question.",
+"topic": "c0",
+"kit": [
+"Callback · Day 1",
+"Yesterday's chart raised a question.",
+"Zone C grew 38.0% in November. Today we ask why, and whether the answer is a fact."
+],
+"chrome": []
+},
+{
+"n": 5,
+"id": "c0chk1",
+"kind": "check",
+"title": "Quick check",
+"topic": "c0",
+"kit": [
+"You ask Copilot to summarize the parking update, and it summarizes the wrong document. Which element was missing?",
+"The goal",
+"The source",
+"The expectations"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 6,
+"id": "c0chk2",
+"kind": "check",
+"title": "Quick check",
+"topic": "c0",
+"kit": [
+"Copilot's reply to Sanabel Kids Wear gives the technician visit as Thursday. What do you do?",
+"Send it: Copilot read the whole thread",
+"Check the date in the latest email first",
+"Ask Copilot whether it is sure"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 7,
+"id": "c1story",
+"kind": "story",
+"title": "Block 1 · Fact or assumption",
+"topic": "c1",
+"kit": [
+"Block 1 · Fact or assumption",
+"Thursday 3 December, 09:10",
+"Zone C visitors jumped 38.0% in November. Copilot says “the new café drove the increase.” The GM wants it in the pack.",
+"A neat answer is not always a true one.",
+"Separate a supported observation from an assumption.",
+"01"
+],
+"chrome": [
+"Goal:"
+]
+},
+{
+"n": 8,
+"id": "c1scene",
+"kind": "scene",
+"title": "A receipt or a rumor?",
+"topic": "c1",
+"kit": [
+"Block 1 · the picture",
+"A receipt or a rumor?",
+"A receipt shows where a number came from. A rumor sounds right, but nobody can show you the source.",
+"Ask: can I point to it in the file?",
+"Receipt",
+"Rumor",
+"In the file",
+"Sounds right"
+],
+"chrome": []
+},
+{
+"n": 9,
+"id": "c1term",
+"kind": "term",
+"title": "Supported, or assumed?",
+"topic": "c1",
+"kit": [
+"Block 1 · the idea",
+"Supported, or assumed?",
+"Observation vs assumption",
+"Supported: it points to data. Assumed: nobody checked it.",
+"“Zone C visitors rose 38%.”",
+"“The café caused it.” Check before you write it.",
+"An unusual result is a question, not an answer."
+],
+"chrome": [
+"The idea"
+]
+},
+{
+"n": 10,
+"id": "c1stats",
+"kind": "stats",
+"title": "Three numbers to weigh.",
+"topic": "c1",
+"kit": [
+"Block 1 · the numbers",
+"Three numbers to weigh.",
+"Does a small café explain the jump?",
+"Source: qurtuba-mall-footfall-sales-2026.xlsx (fictional)",
+"+38.0%",
+"Zone C visitors",
+"October to November.",
+"KWD 6.40 → KWD 6.00",
+"Sales per visitor",
+"More visitors, less spent each.",
+"KWD 27,900",
+"New café sales",
+"Its whole November."
+],
+"chrome": []
+},
+{
+"n": 11,
+"id": "c1pp",
+"kind": "player",
+"title": "Demo 2.1 · playback",
+"topic": "c1",
+"kit": [
+"Demo 2.1",
+"Explain the formula, then look for a cause",
+"Microsoft 365 Copilot in Excel",
+"Label each sentence: supported, or an assumption to check.",
+"Goal",
+"List what else happened in Zone C in November.",
+"Context",
+"Copilot blamed the new café. The general manager wants the cause in the board pack.",
+"Source",
+"Use the other sheets in this workbook.",
+"Expectations",
+"Say which explanation the data supports, and show the numbers.",
+"Explanation",
+"Where to check it",
+"Verdict",
+"The new café",
+"Its November sales on the Tenant sales sheet",
+"Your turn",
+"Something else in Zone C",
+"The other sheets in the workbook",
+"Your turn",
+"More families overall",
+"Footfall in Zones A and B",
+"Your turn",
+"Method: every explanation gets a place to check it.",
+"Verdict: supported only when the file shows it.",
+"Task 2.1: you give the verdicts.",
+"qurtuba-mall-footfall-sales-2026.xlsx"
+],
+"chrome": [
+"Prompt playback",
+"Example",
+"typical result",
+"the perfect run",
+"fictional data",
+"Press",
+"to build the prompt, one part at a time",
+"file attached",
+"files attached",
+"Message",
+"The formula",
+"Send",
+"Result",
+"Decision",
+"Back",
+"Replay",
+"Next",
+"next step",
+"back",
+"replay",
+"Space",
+"Enter",
+"R",
+"Playback of the ideal run. The live tool may word it differently. All figures are fictional training data.",
+"Word",
+"Excel",
+"PowerPoint",
+"PDF",
+"Email",
+"Text",
+"file",
+"W",
+"X",
+"P",
+"CSV",
+"T",
+"F"
+]
+},
+{
+"n": 12,
+"id": "c1task",
+"kind": "task",
+"title": "Your turn 2.1",
+"topic": "c1",
+"kit": [
+"Task 2.1",
+"in pairs",
+"Microsoft 365 Copilot in Excel",
+"Compare each store's months. Find the cause in the file.",
+"Ask Copilot for a chart of Zone C footfall that marks the cause you found.",
+"qurtuba-mall-footfall-sales-2026.xlsx",
+"qurtuba-footfall-day1-catchup.xlsx",
+"Find the unusual result.",
+"Label two observations: supported or assumption.",
+"Find one number that looks wrong.",
+"Find the unusual",
+"Which zone or tenant had an unusual result from September to November? Show the numbers.",
+"Look for a cause",
+"Using the other sheets in this workbook, list what else happened in Zone C in November, and say which explanation the data supports.",
+"Copilot slow, or not in this app? Use Copilot Chat with the file, or continue from the backup.",
+"Your turn: fact or assumption.",
+"Block 1 · Fact or assumption"
+],
+"chrome": [
+"Your turn",
+"Finished early?",
+"What to look for",
+"Weak prompt",
+"Your rewrite",
+"points",
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time",
+"Copy",
+"copy, paste, then check",
+"is on your",
+"prompt sheet",
+"If the tool is slow, continue from the backup on the screen.",
+"Where we are",
+"B1",
+"B2",
+"B3",
+"Project"
+]
+},
+{
+"n": 13,
+"id": "c1chk",
+"kind": "check",
+"title": "Quick check",
+"topic": "c1",
+"kit": [
+"Debrief: the Events sheet shows the Winter Kids Festival in Zone C, 6 to 28 Nov 2026. What can you write?",
+"“The new café caused the rise.”",
+"“The rise matches the festival dates; check it with Marketing.”",
+"“Zone C is now our most popular zone for good.”"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 14,
+"id": "c1typo",
+"kind": "rule",
+"title": "One number was ten times too big.",
+"topic": "c1",
+"kit": [
+"Block 1 · the typo",
+"One number was ten times too big.",
+"Saffron & Sage in October: 412,000 in the file, about 41,200 in every other month's pattern. Copilot added it without a question."
+],
+"chrome": []
+},
+{
+"n": 15,
+"id": "c1chk2",
+"kind": "check",
+"title": "Quick check",
+"topic": "c1",
+"kit": [
+"You find Saffron & Sage's October sales at 412,000. What do you do first?",
+"Change it to 41,200 yourself",
+"Flag it and confirm the value with Finance or the tenant",
+"Ask Copilot to remove the row"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 16,
+"id": "c2story",
+"kind": "story",
+"title": "Block 2 · PowerPoint",
+"topic": "c2",
+"kit": [
+"Block 2 · PowerPoint",
+"Thursday 3 December, 09:50",
+"Noura presents the Q3 leasing update at 12:00. Six slides, in the company template. The deck is not ready.",
+"A deck should not take all morning.",
+"Build a first-draft deck in the company template, then check every number.",
+"02"
+],
+"chrome": [
+"Goal:"
+]
+},
+{
+"n": 17,
+"id": "c2scene",
+"kind": "scene",
+"title": "A designer who follows your brand book.",
+"topic": "c2",
+"kit": [
+"Block 2 · the picture",
+"A designer who follows your brand book.",
+"You hand over your notes and the brand book. The designer builds the slides. You check the story and the numbers.",
+"Your template. Your report. Your final check.",
+"You",
+"Designer",
+"Brand book",
+"Report",
+"Template"
+],
+"chrome": []
+},
+{
+"n": 18,
+"id": "c2term",
+"kind": "term",
+"title": "Open the template. Point to the report.",
+"topic": "c2",
+"kit": [
+"Block 2 · the idea",
+"Open the template. Point to the report.",
+"A deck from a file",
+"Copilot creates a deck from a Word file, in your open template.",
+"Open the template…",
+"…then create a presentation from the report.",
+"Template first, never a blank deck."
+],
+"chrome": [
+"The idea"
+]
+},
+{
+"n": 19,
+"id": "c2list",
+"kind": "list",
+"title": "A first draft, then three passes.",
+"topic": "c2",
+"kit": [
+"Block 2 · refine the draft",
+"A first draft, then three passes.",
+"Copilot builds it. You make it right.",
+"One message per slide.",
+"Every number checked against the report.",
+"Speaker notes in your own words.",
+"Your template kept on every slide."
+],
+"chrome": []
+},
+{
+"n": 20,
+"id": "c2pp",
+"kind": "player",
+"title": "Demo 2.2 · playback",
+"topic": "c2",
+"kit": [
+"Demo 2.2",
+"From the Q3 document to a deck in the template",
+"Microsoft 365 Copilot in PowerPoint",
+"Check every number on every slide against the document before you present.",
+"Goal",
+"Create a six-slide presentation on the Q3 leasing update.",
+"Context",
+"Noura presents it to the leasing committee at 12:00. They want the facts fast, one message per slide.",
+"Source",
+"Use only qurtuba-q3-leasing-update.docx.",
+"Expectations",
+"Six slides: title, occupancy by zone, renewals, new tenants, the pipeline, next steps. Short titles that state the message. Speaker notes on each slide.",
+"Slide",
+"Message",
+"1",
+"Q3 leasing update: occupancy holds at 92%",
+"2",
+"Occupancy is 92.2%: Zone C trails at 88.0%",
+"3",
+"14 renewals, rents up +6.5% on average",
+"4",
+"6 new tenants opened in Q3",
+"5",
+"9 units are in negotiation; 14 are vacant",
+"6",
+"Next steps for Q4",
+"In the template: Copilot fills the company layouts.",
+"One message per slide: the title says it.",
+"Check: 92.2% overall, not a rounded guess.",
+"qurtuba-q3-leasing-update.docx",
+"qurtuba-company-template.pptx"
+],
+"chrome": [
+"Prompt playback",
+"Example",
+"typical result",
+"the perfect run",
+"fictional data",
+"Press",
+"to build the prompt, one part at a time",
+"file attached",
+"files attached",
+"Message",
+"The formula",
+"Send",
+"Result",
+"Decision",
+"Back",
+"Replay",
+"Next",
+"next step",
+"back",
+"replay",
+"Space",
+"Enter",
+"R",
+"Playback of the ideal run. The live tool may word it differently. All figures are fictional training data.",
+"Word",
+"Excel",
+"PowerPoint",
+"PDF",
+"Email",
+"Text",
+"file",
+"W",
+"X",
+"P",
+"CSV",
+"T",
+"F"
+]
+},
+{
+"n": 21,
+"id": "c2chk",
+"kind": "check",
+"title": "Quick check",
+"topic": "c2",
+"kit": [
+"Copilot's slide says “Occupancy 90%”. The report says 92.2%. What do you do?",
+"Keep 90%: it is close enough",
+"Change it to 92.2% and check the other numbers",
+"Delete the slide"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 22,
+"id": "c2task",
+"kind": "task",
+"title": "Your turn 2.2",
+"topic": "c2",
+"kit": [
+"Task 2.2",
+"on your own",
+"Microsoft 365 Copilot in PowerPoint",
+"Read the percentages on slide 2 against the document.",
+"Restructure qurtuba-messy-leasing-deck.pptx and find the number that does not match.",
+"qurtuba-q3-leasing-update.docx",
+"qurtuba-company-template.pptx",
+"Open the company template.",
+"Create a deck from the Q3 report.",
+"One message per slide.",
+"Check every number.",
+"The deck",
+"Create a six-slide presentation on the Q3 leasing update. Noura presents it to the leasing committee at 12:00. They want the facts fast, one message per slide. Use only qurtuba-q3-leasing-update.docx. Six slides: title, occupancy by zone, renewals, new tenants, the pipeline, next steps. Short titles that state the message. Speaker notes on each slide.",
+"Fix the story",
+"Rewrite each slide title so it states the main message in under ten words. Keep every number.",
+"Copilot slow, or not in this app? Use Copilot Chat with the file, or continue from the backup.",
+"Your turn: the leasing update deck.",
+"Block 2 · PowerPoint"
+],
+"chrome": [
+"Your turn",
+"Finished early?",
+"What to look for",
+"Weak prompt",
+"Your rewrite",
+"points",
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time",
+"Copy",
+"copy, paste, then check",
+"is on your",
+"prompt sheet",
+"If the tool is slow, continue from the backup on the screen.",
+"Where we are",
+"B1",
+"B2",
+"B3",
+"Project"
+]
+},
+{
+"n": 23,
+"id": "c3story",
+"kind": "story",
+"title": "Block 3 · Skills",
+"topic": "c3",
+"kit": [
+"Block 3 · Skills",
+"Sunday 29 November, 08:30",
+"Every Sunday, Hessa writes the same hotel update by hand: the occupancy table, a summary, an email. It takes an hour.",
+"Same job every week. Describe it once.",
+"Turn a weekly routine into a Copilot skill.",
+"03"
+],
+"chrome": [
+"Goal:"
+]
+},
+{
+"n": 24,
+"id": "c3scene",
+"kind": "scene",
+"title": "The routine you write for a new colleague.",
+"topic": "c3",
+"kit": [
+"Block 3 · the picture",
+"The routine you write for a new colleague.",
+"You write the steps, the rules and the output once, and attach the template. Every week, they follow it.",
+"A skill is that written routine, for Copilot.",
+"You",
+"New colleague",
+"Steps",
+"Rules",
+"Output",
+"Files"
+],
+"chrome": []
+},
+{
+"n": 25,
+"id": "c3term",
+"kind": "term",
+"title": "A skill remembers the routine.",
+"topic": "c3",
+"kit": [
+"Block 3 · the idea",
+"A skill remembers the routine.",
+"Copilot skill",
+"A skill: reusable instructions Copilot follows each time.",
+"Like the written routine…",
+"…you describe the job once, then run it every week.",
+"Describe it once. Check it every time."
+],
+"chrome": [
+"The idea"
+]
+},
+{
+"n": 26,
+"id": "c3flow",
+"kind": "list",
+"title": "Five steps, tested in Copilot.",
+"topic": "c3",
+"kit": [
+"Block 3 · the flow",
+"Five steps, tested in Copilot.",
+"Describe it once. Run it every week.",
+"Describe the routine in chat.",
+"Answer Copilot's questions.",
+"Save the skill from the card.",
+"Try it on a sample file.",
+"Improve one instruction."
+],
+"chrome": []
+},
+{
+"n": 27,
+"id": "c3where",
+"kind": "table",
+"title": "Where each step lives.",
+"topic": "c3",
+"kit": [
+"Block 3 · in Copilot",
+"Where each step lives.",
+"Test on a sample first.",
+"Step",
+"In Copilot",
+"Create",
+"Chat: “Create a skill called …”",
+"Save",
+"The card: Save skill",
+"Run",
+"+ → More → Chat with agents and skills",
+"Auto",
+"Plugins → Added: the switch"
+],
+"chrome": []
+},
+{
+"n": 28,
+"id": "c3pp",
+"kind": "player",
+"title": "Demo 2.3 · playback",
+"topic": "c3",
+"kit": [
+"Demo 2.3",
+"Turn the weekly update into a skill",
+"Copilot Chat",
+"The skill saves the routine, not the check. You still check every number.",
+"Goal",
+"Create a skill called \"Weekly hotel occupancy update\".",
+"Context",
+"Every Sunday I send the Qurtuba Gate Hotel manager last week's occupancy update. The hotel has 210 rooms.",
+"Source",
+"I upload last week's spreadsheet: Date, Occupancy %, ADR (KWD), Room Revenue (KWD).",
+"Expectations",
+"Give average occupancy, average ADR (revenue divided by rooms sold; rooms sold = Occupancy % x 210) and total revenue. Flag days that moved over 10 points. Draft a manager email under 120 words. Show the numbers you used.",
+"Step",
+"What you see",
+"What you do",
+"1 · Describe",
+"Copilot asks questions back",
+"Answer them",
+"2 · Save",
+"A card with Save skill",
+"Click Save skill",
+"3 · Run",
+"Edit and Try skill",
+"Try skill with the file",
+"4 · Improve",
+"The result",
+"Check, then Edit one instruction",
+"Describe once: the outcome, the steps, the rules, the format.",
+"Run weekly: 78.0% average occupancy this week.",
+"Still yours: the check. The skill saves the routine, not the checking.",
+"qurtuba-hotel-occupancy-nov-2026.xlsx"
+],
+"chrome": [
+"Prompt playback",
+"Example",
+"typical result",
+"the perfect run",
+"fictional data",
+"Press",
+"to build the prompt, one part at a time",
+"file attached",
+"files attached",
+"Message",
+"The formula",
+"Send",
+"Result",
+"Decision",
+"Back",
+"Replay",
+"Next",
+"next step",
+"back",
+"replay",
+"Space",
+"Enter",
+"R",
+"Playback of the ideal run. The live tool may word it differently. All figures are fictional training data.",
+"Word",
+"Excel",
+"PowerPoint",
+"PDF",
+"Email",
+"Text",
+"file",
+"W",
+"X",
+"P",
+"CSV",
+"T",
+"F"
+]
+},
+{
+"n": 29,
+"id": "c3chk",
+"kind": "check",
+"title": "Quick check",
+"topic": "c3",
+"kit": [
+"Hessa's skill writes the Sunday email. Who checks the numbers?",
+"Nobody: the skill already checked them",
+"Hessa, before the email goes out",
+"The hotel manager who reads it"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 30,
+"id": "c3fallback",
+"kind": "rule",
+"title": "Skills switched off? Build an agent.",
+"topic": "c3",
+"kit": [
+"Block 3 · the fallback",
+"Skills switched off? Build an agent.",
+"Some companies turn skills off. Then paste the same instructions into a new agent in Agent Builder."
+],
+"chrome": []
+},
+{
+"n": 31,
+"id": "c3chk2",
+"kind": "check",
+"title": "Quick check",
+"topic": "c3",
+"kit": [
+"Your laptop shows no skills, but Agents works. What do you do?",
+"Skip the task",
+"Paste the same instructions into a new agent",
+"Ask IT to switch skills on now"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 32,
+"id": "c3relay",
+"kind": "scene",
+"title": "A relay race. Check the baton.",
+"topic": "c3",
+"kit": [
+"Block 3 · across apps",
+"A relay race. Check the baton.",
+"Numbers start in Excel, become a summary in Word, slides in PowerPoint and an email in Outlook. Check at every handover.",
+"One wrong number travels to every app.",
+"Excel",
+"Word",
+"PowerPoint",
+"Outlook",
+"check",
+"check",
+"check"
+],
+"chrome": []
+},
+{
+"n": 33,
+"id": "c3check",
+"kind": "list",
+"title": "Five checks before it goes out.",
+"topic": "c3",
+"kit": [
+"Block 3 · the quality checklist",
+"Five checks before it goes out.",
+"Copilot drafts. You check. You decide.",
+"Facts match the source.",
+"Numbers: check two or three.",
+"Tone fits the reader.",
+"Data: only what the task needs.",
+"Owner: a person decides."
+],
+"chrome": []
+},
+{
+"n": 34,
+"id": "c3task",
+"kind": "task",
+"title": "Your turn 2.3",
+"topic": "c3",
+"kit": [
+"Task 2.3",
+"in pairs",
+"Copilot Chat · Skills",
+"Check the average occupancy and every flagged day yourself.",
+"Add a step to the skill that makes a one-slide summary.",
+"qurtuba-hotel-occupancy-nov-2026.xlsx",
+"Create the skill in Copilot Chat.",
+"Answer its questions. Save it.",
+"Run it on the November file.",
+"Check it. Improve one instruction.",
+"Create the skill",
+"Create a skill called \"Weekly hotel occupancy update\". Every Sunday I send the Qurtuba Gate Hotel manager last week's occupancy update. The hotel has 210 rooms. I upload last week's spreadsheet: Date, Occupancy %, ADR (KWD), Room Revenue (KWD). Give average occupancy, average ADR (revenue divided by rooms sold; rooms sold = Occupancy % x 210) and total revenue. Flag days that moved over 10 points. Draft a manager email under 120 words. Show the numbers you used.",
+"Run it",
+"Run the weekly update for Sunday 22 to Saturday 28 November 2026 using the attached file.",
+"Copilot slow, or not in this app? Use Copilot Chat with the file, or continue from the backup.",
+"Your turn: the weekly occupancy skill.",
+"Block 3 · Skills and the checklist"
+],
+"chrome": [
+"Your turn",
+"Finished early?",
+"What to look for",
+"Weak prompt",
+"Your rewrite",
+"points",
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time",
+"Copy",
+"copy, paste, then check",
+"is on your",
+"prompt sheet",
+"If the tool is slow, continue from the backup on the screen.",
+"Where we are",
+"B1",
+"B2",
+"B3",
+"Project"
+]
+},
+{
+"n": 35,
+"id": "c4story",
+"kind": "story",
+"title": "Mini Project",
+"topic": "c4",
+"kit": [
+"Mini Project",
+"Thursday 3 December, 11:20",
+"Your manager asks: which weekly task will you do faster from next week? You have the afternoon.",
+"One task. One checked output. One skill.",
+"Take one Qurtuba Gate task from source pack to a checked result.",
+"·"
+],
+"chrome": [
+"Goal:"
+]
+},
+{
+"n": 36,
+"id": "c4pick",
+"kind": "table",
+"title": "Pick one scenario.",
+"topic": "c4",
+"kit": [
+"Mini Project",
+"Pick one scenario.",
+"Keep it bounded.",
+"Scenario",
+"Output",
+"A",
+"Leasing meeting pack",
+"Deck, cover email",
+"B",
+"Performance update",
+"Summary, chart, email",
+"C",
+"Tenant or guest replies",
+"Summary, reply, checks",
+"D",
+"National Day campaign",
+"Brief, posts, tenant email"
+],
+"chrome": []
+},
+{
+"n": 37,
+"id": "c4good",
+"kind": "list",
+"title": "A result your manager can use on Monday.",
+"topic": "c4",
+"kit": [
+"Mini Project · what good looks like",
+"A result your manager can use on Monday.",
+"Small and checked beats big and unchecked.",
+"One output and its email.",
+"A skill that repeats it.",
+"Your checks, written down.",
+"Ready after one final read."
+],
+"chrome": []
+},
+{
+"n": 38,
+"id": "c4chk",
+"kind": "check",
+"title": "Quick check",
+"topic": "c4",
+"kit": [
+"Your project sends the November numbers to the GM. What is in scope?",
+"A flow that emails it automatically every month",
+"A checked summary, the email, and a skill that repeats it",
+"A dashboard for every month of 2026"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 39,
+"id": "c4task",
+"kind": "task",
+"title": "Your turn 2.4",
+"topic": "c4",
+"kit": [
+"Task 2.4",
+"on your own or in pairs",
+"Microsoft 365 Copilot",
+"Pick the scenario closest to your own job. Start small and finish.",
+"Run your skill a second time on a different month or tenant and compare the results.",
+"qurtuba-mini-project-pack.docx",
+"qurtuba-company-template.pptx",
+"Pick a scenario. Plan it.",
+"Build the output in two or three apps.",
+"Turn it into a skill.",
+"Run the checklist.",
+"Plan the project",
+"Goal: help me plan my Mini Project. Context: I chose scenario [A, B, C or D] from the Qurtuba Gate Mini Project pack and I have 75 minutes. Source: use the scenario brief in the attached pack. Expectations: a short plan with the output, the email, the apps to use and the checks, in six bullets.",
+"Turn it into a skill",
+"Create a skill for the routine I did in this chat: [describe the steps, the source files and the output format]. Always show the numbers and facts you used so I can check them.",
+"Copilot slow, or not in this app? Use Copilot Chat with the file, or continue from the backup.",
+"Your turn: mini Project.",
+"Mini Project"
+],
+"chrome": [
+"Your turn",
+"Finished early?",
+"What to look for",
+"Weak prompt",
+"Your rewrite",
+"points",
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time",
+"Copy",
+"copy, paste, then check",
+"is on your",
+"prompt sheet",
+"If the tool is slow, continue from the backup on the screen.",
+"Where we are",
+"B1",
+"B2",
+"B3",
+"Project"
+]
+},
+{
+"n": 40,
+"id": "c4build",
+"kind": "timer",
+"title": "Build it. Check it.",
+"topic": "c4",
+"kit": [
+"Mini Project · 12:15",
+"Build it. Check it.",
+"Build your output, then the skill that repeats it. Run the five checks before you call it done."
+],
+"chrome": [
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time"
+]
+},
+{
+"n": 41,
+"id": "c4refine",
+"kind": "timer",
+"title": "Swap, test, improve.",
+"topic": "c4",
+"kit": [
+"Mini Project · 13:40",
+"Swap, test, improve.",
+"Swap with the next pair. Run their skill on their file. Give one check they missed. Then fix yours."
+],
+"chrome": [
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time"
+]
+},
+{
+"n": 42,
+"id": "c5rule",
+"kind": "rule",
+"title": "Five demos. Five minutes each.",
+"topic": "c5",
+"kit": [
+"Demonstrations",
+"Five demos. Five minutes each.",
+"The need, the method, the output and its value. Volunteers first; then we fill the missing scenarios."
+],
+"chrome": []
+},
+{
+"n": 43,
+"id": "c5fb",
+"kind": "list",
+"title": "Five points. One to four each.",
+"topic": "c5",
+"kit": [
+"Demonstrations · feedback",
+"Five points. One to four each.",
+"Feedback, not a grade.",
+"Relevance to the work task.",
+"Prompt clarity, reusable.",
+"Accuracy of every number.",
+"Quality of the output.",
+"Responsible data handling."
+],
+"chrome": []
+},
+{
+"n": 44,
+"id": "c5go",
+"kind": "timer",
+"title": "Show the need, then the result.",
+"topic": "c5",
+"kit": [
+"Demonstrations · 13:55",
+"Show the need, then the result.",
+"Start with the business need. Show the output, one checked number and the skill."
+],
+"chrome": [
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time"
+]
+},
+{
+"n": 45,
+"id": "c6next",
+"kind": "list",
+"title": "One routine. Next week.",
+"topic": "c6",
+"kit": [
+"Your next step",
+"One routine. Next week.",
+"Small, safe, checked.",
+"Name one weekly routine.",
+"Its goal and its source.",
+"Its check before it goes out.",
+"Make it a skill on Sunday."
+],
+"chrome": []
+},
+{
+"n": 46,
+"id": "c6write",
+"kind": "timer",
+"title": "Write it down. Share one.",
+"topic": "c6",
+"kit": [
+"Your next step · 14:25",
+"Write it down. Share one.",
+"Write your routine, its goal, its source and its check. Then two people read theirs aloud."
+],
+"chrome": [
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time"
+]
+},
+{
+"n": 47,
+"id": "c6chk",
+"kind": "check",
+"title": "Quick check",
+"topic": "c6",
+"kit": [
+"Copilot drafted a letter to a tenant. Who is accountable for what is sent?",
+"Copilot",
+"You, the person who reviews and sends it",
+"The IT department"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 48,
+"id": "w2",
+"kind": "wrap",
+"title": "Wrap-up",
+"topic": "c6",
+"kit": [
+"Copilot drafts. You decide.",
+"Next week: one routine, made a skill.",
+"1",
+"You built",
+"A deck, a skill, a Mini Project.",
+"2",
+"You found",
+"A café blamed for a festival.",
+"3",
+"The habit",
+"Draft, check, decide."
+],
+"chrome": [
+"Today",
+"wrap-up",
+"Next"
+]
+},
+{
+"n": 49,
+"id": "c6map",
+"kind": "map",
+"title": "MAP test · after",
+"topic": "c6",
+"kit": [
+"Post-MAP test",
+"Final satisfaction survey",
+"Day 2 · Thu 3 Dec · 14:35",
+"Day 2 · Thu 3 Dec · 14:45",
+"13 questions, the same as on Day 1. Not graded. Phone only: no notes, no search, no AI. Then scan the second code for the final survey.",
+"after"
+],
+"chrome": [
+"MAP test",
+"Scan the QR code.",
+"Open the link.",
+"minutes",
+"Scan with your phone",
+"The trainer shares the link",
+"Time",
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time"
+]
+},
+{
+"n": 50,
+"id": "close2",
+"kind": "close",
+"title": "Close",
+"topic": "close",
+"kit": [
+"Copilot drafts. You decide.",
+"Thank you. Copilot drafts. You check. You decide."
+],
+"chrome": [
+"Day",
+"close",
+"×"
+]
+}
+]

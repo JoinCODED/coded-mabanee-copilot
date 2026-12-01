@@ -1,0 +1,736 @@
+[
+{
+"say": "Yesterday you checked a notice, a reply, a brief and a chart. Today you turn that work into something you can repeat.",
+"do": "Welcome back.",
+"expect": null,
+"silent": "ask one person which check they used at work after yesterday.",
+"fallback": null,
+"more": [
+"Laptop check: Copilot Chat is open, and the footfall file from yesterday is downloaded.",
+"Today: Excel again, PowerPoint, skills, then most of the afternoon on your own Mini Project."
+],
+"time": "09:00 · cover",
+"t": "open",
+"k": "cover",
+"h": "Cover: welcome",
+"flat": "09:00 · cover. · Do: Welcome back. · Laptop check: Copilot Chat is open, and the footfall file from yesterday is downloaded. · Today: Excel again, PowerPoint, skills, then most of the afternoon on your own Mini Project. · If the room is silent: ask one person which check they used at work after yesterday. · Say: “Yesterday you checked a notice, a reply, a brief and a chart. Today you turn that work into something you can repeat.”"
+},
+{
+"say": "These are things you will do yourself today, on made-up Qurtuba Gate files.",
+"do": "Read the outcomes. Ask which one matters most for their own job.",
+"expect": "Most people pick email or presentations.",
+"silent": "pick the one you use most and say why.",
+"fallback": null,
+"more": [],
+"time": null,
+"t": "open",
+"k": "outcomes",
+"h": "Outcomes",
+"flat": "Do: Read the outcomes. Ask which one matters most for their own job. · Expect: Most people pick email or presentations. · If the room is silent: pick the one you use most and say why. · Say: “These are things you will do yourself today, on made-up Qurtuba Gate files.”"
+},
+{
+"say": "This morning gives you the tools. This afternoon you use them on one real kind of task.",
+"do": "Point to the Mini Project blocks after 11:20. Lunch and Dhuhr is at 11:35.",
+"expect": null,
+"silent": "ask which block they expect to be hardest.",
+"fallback": null,
+"more": [
+"What happens: 09:00, Yesterday's chart and three quick questions; 09:10, Compare, find the unusual result, test the claim · Task 2.1; 09:50, A deck from a reviewed document, in the company template · Task 2.2; 10:40, Turn a routine into a Copilot skill · Task 2.3; 11:20, Choose a scenario and plan · Task 2.4; 12:15, Two or three apps, one checked output; 13:40, Peer check, then about five demos; 14:20, One routine you will turn into a skill next week; 14:35, The same test as Day 1; 14:45, About 5 minutes."
+],
+"time": null,
+"t": "open",
+"k": "road",
+"h": "Road: the shape of Day 2",
+"flat": "Do: Point to the Mini Project blocks after 11:20. Lunch and Dhuhr is at 11:35. · What happens: 09:00, Yesterday's chart and three quick questions; 09:10, Compare, find the unusual result, test the claim · Task 2.1; 09:50, A deck from a reviewed document, in the company template · Task 2.2; 10:40, Turn a routine into a Copilot skill · Task 2.3; 11:20, Choose a scenario and plan · Task 2.4; 12:15, Two or three apps, one checked output; 13:40, Peer check, then about five demos; 14:20, One routine you will turn into a skill next week; 14:35, The same test as Day 1; 14:45, About 5 minutes. · If the room is silent: ask which block they expect to be hardest. · Say: “This morning gives you the tools. This afternoon you use them on one real kind of task.”"
+},
+{
+"say": "Two quick questions on yesterday, then we go back to that chart.",
+"do": "Show yesterday's footfall chart from Task 1.7 on the presenting laptop.",
+"expect": "Most people remember that Zone C grew most.",
+"silent": "read the checked sentence from Task 1.7 aloud.",
+"fallback": null,
+"more": [
+"Yesterday's checked sentence: Zone C grew most from October to November (38.0% more visitors), but its sales per visitor fell from KWD 6.40 to KWD 6.00."
+],
+"time": "09:00-09:10",
+"t": "c0",
+"k": "rule",
+"h": "Yesterday's chart raised a question.",
+"flat": "09:00-09:10. · Do: Show yesterday's footfall chart from Task 1.7 on the presenting laptop. · Expect: Most people remember that Zone C grew most. · Yesterday's checked sentence: Zone C grew most from October to November (38.0% more visitors), but its sales per visitor fell from KWD 6.40 to KWD 6.00. · If the room is silent: read the checked sentence from Task 1.7 aloud. · Say: “Two quick questions on yesterday, then we go back to that chart.”"
+},
+{
+"say": null,
+"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
+"expect": "Option B.",
+"silent": "ask one table to choose together, then tap their choice.",
+"fallback": null,
+"more": [],
+"time": "1 min",
+"t": "c0",
+"k": "check",
+"h": "Quick check",
+"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
+},
+{
+"say": null,
+"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
+"expect": "Option B.",
+"silent": "ask one table to choose together, then tap their choice.",
+"fallback": null,
+"more": [],
+"time": "1 min",
+"t": "c0",
+"k": "check",
+"h": "Quick check",
+"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
+},
+{
+"say": null,
+"do": "Ask: would you put Copilot's sentence in the board pack?",
+"expect": "Some say yes: it sounds logical.",
+"silent": "Ask what proof the GM would want to see.",
+"fallback": null,
+"more": [
+"The café is Bean & Dates Cafe, which opened on 1 November."
+],
+"time": "09:10-09:50",
+"t": "c1",
+"k": "story",
+"h": "Block 1 · Fact or assumption",
+"flat": "09:10-09:50. · Do: Ask: would you put Copilot's sentence in the board pack? · Expect: Some say yes: it sounds logical. · The café is Bean & Dates Cafe, which opened on 1 November. · If the room is silent: Ask what proof the GM would want to see."
+},
+{
+"say": "Copilot gives both receipts and rumors. Your job is to tell them apart.",
+"do": "Ask: when you hear a reason in a meeting, how do you know it is true?",
+"expect": "Someone shows the data or the event.",
+"silent": "give an example: a sales rise that was really a holiday.",
+"fallback": null,
+"more": [],
+"time": null,
+"t": "c1",
+"k": "scene",
+"h": "A receipt or a rumor?",
+"flat": "Do: Ask: when you hear a reason in a meeting, how do you know it is true? · Expect: Someone shows the data or the event. · If the room is silent: give an example: a sales rise that was really a holiday. · Say: “Copilot gives both receipts and rumors. Your job is to tell them apart.”"
+},
+{
+"say": null,
+"do": "Read both sentences. Ask which one you can prove from the Footfall sheet.",
+"expect": "The 38% rise is in the data; the cause is not.",
+"silent": "Point to the Footfall sheet: the rise is there, the reason is not.",
+"fallback": null,
+"more": [
+"A cause needs evidence: an event, a change, a date that matches."
+],
+"time": null,
+"t": "c1",
+"k": "term",
+"h": "Supported, or assumed?",
+"flat": "Do: Read both sentences. Ask which one you can prove from the Footfall sheet. · Expect: The 38% rise is in the data; the cause is not. · A cause needs evidence: an event, a change, a date that matches. · If the room is silent: Point to the Footfall sheet: the rise is there, the reason is not."
+},
+{
+"say": null,
+"do": "Ask: could one café bring more than 100,000 extra visitors?",
+"expect": "No: the café is too small to explain it.",
+"silent": "Ask what else could bring families to Zone C in November.",
+"fallback": null,
+"more": [
+"Zone C had 113,240 more visitors in November than in October."
+],
+"time": null,
+"t": "c1",
+"k": "stats",
+"h": "Three numbers to weigh.",
+"flat": "Do: Ask: could one café bring more than 100,000 extra visitors? · Expect: No: the café is too small to explain it. · Zone C had 113,240 more visitors in November than in October. · If the room is silent: Ask what else could bring families to Zone C in November."
+},
+{
+"say": "A receipt, not a rumor. The data supports one cause better than the other.",
+"do": "Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud.",
+"expect": "The formula divides zone sales by footfall. In November, Zone C had the Winter Kids Festival (6 to 28 Nov 2026). Bean & Dates Cafe sold KWD 27,900 in November, too little to explain 113,240 more visitors.",
+"silent": null,
+"fallback": "No Copilot in the app? Open Copilot Chat, upload the file with the + button, and paste the same prompt.",
+"more": [
+"This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words."
+],
+"time": "3 to 4 min",
+"t": "c1",
+"k": "player",
+"h": "Prompt playback, Demo 2.1: Explain the formula, then look for a cause",
+"flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: The formula divides zone sales by footfall. In November, Zone C had the Winter Kids Festival (6 to 28 Nov 2026). Bean & Dates Cafe sold KWD 27,900 in November, too little to explain 113,240 more visitors. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: No Copilot in the app? Open Copilot Chat, upload the file with the + button, and paste the same prompt. · Say: “A receipt, not a rumor. The data supports one cause better than the other.”"
+},
+{
+"say": "Copilot found the spike. You decide what caused it, and what is a typo.",
+"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
+"expect": "The Zone C rise (38.0%) matches the Winter Kids Festival (6 to 28 Nov 2026): supported. 'The new café caused it' is an assumption (Bean & Dates Cafe sold KWD 27,900). The typo: Saffron & Sage Oct sales are 412,000; they should be about 41,200.",
+"silent": null,
+"fallback": "No Copilot in the app? Open Copilot Chat, upload the file with the + button, and paste the same prompt.",
+"more": [
+"Give the hint at about 5 min.",
+"Fast finishers have an extra task on the slide."
+],
+"time": "16 min work, then share",
+"t": "c1",
+"k": "task",
+"h": "Your turn 2.1: Fact or assumption (16 min, in pairs)",
+"flat": "16 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: The Zone C rise (38.0%) matches the Winter Kids Festival (6 to 28 Nov 2026): supported. 'The new café caused it' is an assumption (Bean & Dates Cafe sold KWD 27,900). The typo: Saffron & Sage Oct sales are 412,000; they should be about 41,200. · Give the hint at about 5 min. · Fast finishers have an extra task on the slide. · Fallback: No Copilot in the app? Open Copilot Chat, upload the file with the + button, and paste the same prompt. · Say: “Copilot found the spike. You decide what caused it, and what is a typo.”"
+},
+{
+"say": null,
+"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
+"expect": "Option B.",
+"silent": "ask one table to choose together, then tap their choice.",
+"fallback": null,
+"more": [],
+"time": "1 min",
+"t": "c1",
+"k": "check",
+"h": "Quick check",
+"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
+},
+{
+"say": "Copilot's math was right. The data was wrong. Only your check caught it.",
+"do": "Show the Tenant sales sheet. Sort by October and point to the top row.",
+"expect": "People see that one café cannot sell ten times more than the others.",
+"silent": "Ask: which month looks strange for this café?",
+"fallback": null,
+"more": [
+"Copilot calculates what is in the file. A typo in the file becomes a typo in the answer.",
+"Ask the tenant or Finance for the right value before you fix it."
+],
+"time": null,
+"t": "c1",
+"k": "rule",
+"h": "One number was ten times too big.",
+"flat": "Do: Show the Tenant sales sheet. Sort by October and point to the top row. · Expect: People see that one café cannot sell ten times more than the others. · Copilot calculates what is in the file. A typo in the file becomes a typo in the answer. · Ask the tenant or Finance for the right value before you fix it. · If the room is silent: Ask: which month looks strange for this café? · Say: “Copilot's math was right. The data was wrong. Only your check caught it.”"
+},
+{
+"say": null,
+"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
+"expect": "Option B.",
+"silent": "ask one table to choose together, then tap their choice.",
+"fallback": null,
+"more": [],
+"time": "1 min",
+"t": "c1",
+"k": "check",
+"h": "Quick check",
+"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
+},
+{
+"say": null,
+"do": "Ask: how do your teams build a deck today?",
+"expect": "Open the company template and copy from a report or an extract.",
+"silent": "Say what most teams told us: they fill the template by hand every week.",
+"fallback": null,
+"more": [],
+"time": "09:50-10:30",
+"t": "c2",
+"k": "story",
+"h": "Block 2 · PowerPoint",
+"flat": "09:50-10:30. · Do: Ask: how do your teams build a deck today? · Expect: Open the company template and copy from a report or an extract. · If the room is silent: Say what most teams told us: they fill the template by hand every week."
+},
+{
+"say": "Copilot in PowerPoint is the designer. The template is its brand book.",
+"do": "Ask: what would you give a designer so the deck looks like Qurtuba Gate?",
+"expect": "The template, the logo, the report.",
+"silent": "name them yourself: the template and the report.",
+"fallback": null,
+"more": [],
+"time": null,
+"t": "c2",
+"k": "scene",
+"h": "A designer who follows your brand book.",
+"flat": "Do: Ask: what would you give a designer so the deck looks like Qurtuba Gate? · Expect: The template, the logo, the report. · If the room is silent: name them yourself: the template and the report. · Say: “Copilot in PowerPoint is the designer. The template is its brand book.”"
+},
+{
+"say": null,
+"do": "Show the Copilot button in PowerPoint on the presenting laptop, with the template open.",
+"expect": "People see their usual starting point.",
+"silent": "Ask: what usually takes longest, the layout or the content?",
+"fallback": "If Copilot is not in PowerPoint, use Copilot Chat: upload the report and ask for a six-slide outline.",
+"more": [
+"Name the Word file in the prompt; Copilot uses the template's layouts."
+],
+"time": null,
+"t": "c2",
+"k": "term",
+"h": "Open the template. Point to the report.",
+"flat": "Do: Show the Copilot button in PowerPoint on the presenting laptop, with the template open. · Expect: People see their usual starting point. · Name the Word file in the prompt; Copilot uses the template's layouts. · If the room is silent: Ask: what usually takes longest, the layout or the content? · Fallback: If Copilot is not in PowerPoint, use Copilot Chat: upload the report and ask for a six-slide outline."
+},
+{
+"say": null,
+"do": "Walk through the passes using the Q3 report.",
+"expect": "The number check is the pass people skip.",
+"silent": "Ask which pass would take them longest.",
+"fallback": null,
+"more": [
+"Q3 occupancy in the report: 92.2% overall, 14 renewals, 6 new tenants."
+],
+"time": null,
+"t": "c2",
+"k": "list",
+"h": "A first draft, then three passes.",
+"flat": "Do: Walk through the passes using the Q3 report. · Expect: The number check is the pass people skip. · Q3 occupancy in the report: 92.2% overall, 14 renewals, 6 new tenants. · If the room is silent: Ask which pass would take them longest."
+},
+{
+"say": "A designer on call who works from your notes and your brand book. You still check every number on every slide.",
+"do": "Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud.",
+"expect": "Six slides in the template: occupancy 92.2% (A 95.7%, B 91.7%, C 88.0%), 14 renewals at +6.5%, 6 new tenants, 9 units in negotiation.",
+"silent": null,
+"fallback": "No Copilot in PowerPoint? Ask Copilot Chat for the six slide titles and bullets from the uploaded document, then paste them into the template.",
+"more": [
+"This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words."
+],
+"time": "3 to 4 min",
+"t": "c2",
+"k": "player",
+"h": "Prompt playback, Demo 2.2: From the Q3 document to a deck in the template",
+"flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: Six slides in the template: occupancy 92.2% (A 95.7%, B 91.7%, C 88.0%), 14 renewals at +6.5%, 6 new tenants, 9 units in negotiation. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: No Copilot in PowerPoint? Ask Copilot Chat for the six slide titles and bullets from the uploaded document, then paste them into the template. · Say: “A designer on call who works from your notes and your brand book. You still check every number on every slide.”"
+},
+{
+"say": null,
+"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
+"expect": "Option B.",
+"silent": "ask one table to choose together, then tap their choice.",
+"fallback": null,
+"more": [],
+"time": "1 min",
+"t": "c2",
+"k": "check",
+"h": "Quick check",
+"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
+},
+{
+"say": "Copilot makes the slides in minutes. The check is what makes them yours.",
+"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
+"expect": "A six-slide deck in the template with one message per slide and checked numbers: 92.2% overall, Zone C lowest at 88.0%, 14 renewals (+6.5%), 6 new tenants, 9 in the pipeline, 14 vacant.",
+"silent": null,
+"fallback": "No Copilot in PowerPoint? Get the titles and bullets from Copilot Chat with the uploaded document, and paste them into the template.",
+"more": [
+"Give the hint at about 5 min.",
+"Fast finishers have an extra task on the slide."
+],
+"time": "17 min work, then share",
+"t": "c2",
+"k": "task",
+"h": "Your turn 2.2: The leasing update deck (17 min, on your own)",
+"flat": "17 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A six-slide deck in the template with one message per slide and checked numbers: 92.2% overall, Zone C lowest at 88.0%, 14 renewals (+6.5%), 6 new tenants, 9 in the pipeline, 14 vacant. · Give the hint at about 5 min. · Fast finishers have an extra task on the slide. · Fallback: No Copilot in PowerPoint? Get the titles and bullets from Copilot Chat with the uploaded document, and paste them into the template. · Say: “Copilot makes the slides in minutes. The check is what makes them yours.”"
+},
+{
+"say": null,
+"do": "Ask: which report do you write the same way every week?",
+"expect": "Weekly reports, status emails, performance updates.",
+"silent": "Offer Hessa's update as the example for the room.",
+"fallback": null,
+"more": [
+"Hessa works in Hotel Guest Relations. The manager reads the email on Sunday morning."
+],
+"time": "10:40-11:20",
+"t": "c3",
+"k": "story",
+"h": "Block 3 · Skills",
+"flat": "10:40-11:20. · Do: Ask: which report do you write the same way every week? · Expect: Weekly reports, status emails, performance updates. · Hessa works in Hotel Guest Relations. The manager reads the email on Sunday morning. · If the room is silent: Offer Hessa's update as the example for the room."
+},
+{
+"say": "You hand it over once. Then you only check the result.",
+"do": "Ask: what would you write down for someone who takes over your weekly report?",
+"expect": "The steps, what to check, what the email looks like.",
+"silent": "list them yourself: steps, rules, output, files.",
+"fallback": null,
+"more": [],
+"time": null,
+"t": "c3",
+"k": "scene",
+"h": "The routine you write for a new colleague.",
+"flat": "Do: Ask: what would you write down for someone who takes over your weekly report? · Expect: The steps, what to check, what the email looks like. · If the room is silent: list them yourself: steps, rules, output, files. · Say: “You hand it over once. Then you only check the result.”"
+},
+{
+"say": null,
+"do": "Stress the last line: the skill saves the typing, not the checking.",
+"expect": "People ask whether it learns by itself. It follows what you wrote.",
+"silent": "Ask: what part of Hessa's job does a skill not replace?",
+"fallback": null,
+"more": [
+"Source: Microsoft Support, Create and edit skills with Copilot."
+],
+"time": null,
+"t": "c3",
+"k": "term",
+"h": "A skill remembers the routine.",
+"flat": "Do: Stress the last line: the skill saves the typing, not the checking. · Expect: People ask whether it learns by itself. It follows what you wrote. · Source: Microsoft Support, Create and edit skills with Copilot. · If the room is silent: Ask: what part of Hessa's job does a skill not replace?"
+},
+{
+"say": null,
+"do": "Run the flow live on the presenting laptop as you name each step.",
+"expect": "People are surprised that Copilot interviews them first.",
+"silent": "Ask: why would Copilot ask about the column names?",
+"fallback": "If the live run is slow, use the playback two slides on.",
+"more": [
+"Copilot asks questions back before it builds: the column names, percent or count, how to average.",
+"The screenshots of each step are in _source/research/copilot-skills/ (trainer reference)."
+],
+"time": null,
+"t": "c3",
+"k": "list",
+"h": "Five steps, tested in Copilot.",
+"flat": "Do: Run the flow live on the presenting laptop as you name each step. · Expect: People are surprised that Copilot interviews them first. · Copilot asks questions back before it builds: the column names, percent or count, how to average. · The screenshots of each step are in _source/research/copilot-skills/ (trainer reference). · If the room is silent: Ask: why would Copilot ask about the column names? · Fallback: If the live run is slow, use the playback two slides on."
+},
+{
+"say": null,
+"do": "Point to each place on the presenting laptop.",
+"expect": "The Run path is the one people forget.",
+"silent": "Ask one person to find Plugins on their own laptop.",
+"fallback": null,
+"more": [
+"After saving, the card shows Edit and Try skill.",
+"The switch reads: Let Copilot use this skill automatically."
+],
+"time": null,
+"t": "c3",
+"k": "table",
+"h": "Where each step lives.",
+"flat": "Do: Point to each place on the presenting laptop. · Expect: The Run path is the one people forget. · After saving, the card shows Edit and Try skill. · The switch reads: Let Copilot use this skill automatically. · If the room is silent: Ask one person to find Plugins on their own laptop."
+},
+{
+"say": "Describe the routine once. Copilot asks questions, writes the skill, and you save it.",
+"do": "Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud.",
+"expect": "Copilot asks two or three questions, then shows a skill card with Save skill. The run gives average occupancy 78.0%, average ADR KWD 50.2 (revenue divided by rooms sold), total room revenue KWD 57,604.2, flags 24 Nov 2026: 73% to 61%; 25 Nov 2026: 61% to 81%, and an email under 120 words.",
+"silent": null,
+"fallback": "Skills not visible in Copilot Chat? Build the same routine as an agent in Agent Builder (Agents, then New agent), and paste the same description as its instructions.",
+"more": [
+"This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words."
+],
+"time": "3 to 4 min",
+"t": "c3",
+"k": "player",
+"h": "Prompt playback, Demo 2.3: Turn the weekly update into a skill",
+"flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: Copilot asks two or three questions, then shows a skill card with Save skill. The run gives average occupancy 78.0%, average ADR KWD 50.2 (revenue divided by rooms sold), total room revenue KWD 57,604.2, flags 24 Nov 2026: 73% to 61%; 25 Nov 2026: 61% to 81%, and an email under 120 words. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: Skills not visible in Copilot Chat? Build the same routine as an agent in Agent Builder (Agents, then New agent), and paste the same description as its instructions. · Say: “Describe the routine once. Copilot asks questions, writes the skill, and you save it.”"
+},
+{
+"say": null,
+"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
+"expect": "Option B.",
+"silent": "ask one table to choose together, then tap their choice.",
+"fallback": null,
+"more": [],
+"time": "1 min",
+"t": "c3",
+"k": "check",
+"h": "Quick check",
+"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
+},
+{
+"say": "The idea is the same: describe the routine once.",
+"do": "Show Agents, then New agent, on the presenting laptop.",
+"expect": "A few laptops may not show skills.",
+"silent": "Ask who sees Agents and Skills on their screen.",
+"fallback": null,
+"more": [
+"Admins can manage skill availability. Agent Builder is older and is more often switched on.",
+"The instructions you wrote for the skill work in the agent too."
+],
+"time": null,
+"t": "c3",
+"k": "rule",
+"h": "Skills switched off? Build an agent.",
+"flat": "Do: Show Agents, then New agent, on the presenting laptop. · Expect: A few laptops may not show skills. · Admins can manage skill availability. Agent Builder is older and is more often switched on. · The instructions you wrote for the skill work in the agent too. · If the room is silent: Ask who sees Agents and Skills on their screen. · Say: “The idea is the same: describe the routine once.”"
+},
+{
+"say": null,
+"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
+"expect": "Option B.",
+"silent": "ask one table to choose together, then tap their choice.",
+"fallback": null,
+"more": [],
+"time": "1 min",
+"t": "c3",
+"k": "check",
+"h": "Quick check",
+"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
+},
+{
+"say": "Moving output between apps is fast. Checking at each step keeps it right.",
+"do": "Ask: where would the 412,000 typo end up if nobody checked?",
+"expect": "In the summary, the deck and the email.",
+"silent": "answer it yourself: in every app after Excel.",
+"fallback": null,
+"more": [],
+"time": null,
+"t": "c3",
+"k": "scene",
+"h": "A relay race. Check the baton.",
+"flat": "Do: Ask: where would the 412,000 typo end up if nobody checked? · Expect: In the summary, the deck and the email. · If the room is silent: answer it yourself: in every app after Excel. · Say: “Moving output between apps is fast. Checking at each step keeps it right.”"
+},
+{
+"say": null,
+"do": "Read each check. Ask the room which one Hessa's skill can write into its instructions.",
+"expect": "The skill can show its numbers; a person still decides.",
+"silent": "Point to the cheat sheet: the full checklist is there.",
+"fallback": null,
+"more": [
+"Facts: Every name, date and promise matches the source.",
+"Numbers: Check two or three numbers yourself against the file.",
+"Tone: Right for the reader: tenant, guest, manager or committee.",
+"Data: Only the data the task needs. No card numbers or passwords.",
+"Owner: A person reads it and decides before it goes out."
+],
+"time": null,
+"t": "c3",
+"k": "list",
+"h": "Five checks before it goes out.",
+"flat": "Do: Read each check. Ask the room which one Hessa's skill can write into its instructions. · Expect: The skill can show its numbers; a person still decides. · Facts: Every name, date and promise matches the source. · Numbers: Check two or three numbers yourself against the file. · Tone: Right for the reader: tenant, guest, manager or committee. · Data: Only the data the task needs. No card numbers or passwords. · Owner: A person reads it and decides before it goes out. · If the room is silent: Point to the cheat sheet: the full checklist is there."
+},
+{
+"say": "Next Sunday this takes one file and one click. The check still takes you two minutes.",
+"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
+"expect": "A saved skill and one checked email: average occupancy 78.0%, average ADR KWD 50.2 (or KWD 49.6 if the skill averaged the daily ADR), revenue KWD 57,604.2, flagged days 24 Nov 2026: 73% to 61%; 25 Nov 2026: 61% to 81%.",
+"silent": null,
+"fallback": "Skills not visible? Build the same routine in Agent Builder: Agents, then New agent, and paste the description as the instructions.",
+"more": [
+"Give the hint at about 5 min.",
+"Fast finishers have an extra task on the slide."
+],
+"time": "16 min work, then share",
+"t": "c3",
+"k": "task",
+"h": "Your turn 2.3: The weekly occupancy skill (16 min, in pairs)",
+"flat": "16 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A saved skill and one checked email: average occupancy 78.0%, average ADR KWD 50.2 (or KWD 49.6 if the skill averaged the daily ADR), revenue KWD 57,604.2, flagged days 24 Nov 2026: 73% to 61%; 25 Nov 2026: 61% to 81%. · Give the hint at about 5 min. · Fast finishers have an extra task on the slide. · Fallback: Skills not visible? Build the same routine in Agent Builder: Agents, then New agent, and paste the description as the instructions. · Say: “Next Sunday this takes one file and one click. The check still takes you two minutes.”"
+},
+{
+"say": null,
+"do": "Ask three people which kind of task they would pick.",
+"expect": "Reports, replies, decks, campaigns.",
+"silent": "Offer the performance update as the default.",
+"fallback": null,
+"more": [
+"Work solo or in pairs. Two or three apps, not all of them."
+],
+"time": "11:20-11:35",
+"t": "c4",
+"k": "story",
+"h": "Mini Project",
+"flat": "11:20-11:35. · Do: Ask three people which kind of task they would pick. · Expect: Reports, replies, decks, campaigns. · Work solo or in pairs. Two or three apps, not all of them. · If the room is silent: Offer the performance update as the default."
+},
+{
+"say": null,
+"do": "Read the four rows. Ask each table to choose before lunch.",
+"expect": "B and C are the most common picks.",
+"silent": "Ask: which one is closest to your real job?",
+"fallback": null,
+"more": [
+"A · Leasing meeting pack: Prepare the pack for next week's leasing committee: the Q3 leasing update as a short deck in the company template, and the cover email. Files: qurtuba-q3-leasing-update.docx · qurtuba-company-template.pptx · qurtuba-lease-renewal-excerpt.docx",
+"B · Mall or hotel performance update: Write the November performance update: a checked summary and chart, and the email to the general manager. Files: qurtuba-mall-footfall-sales-2026.xlsx or qurtuba-hotel-occupancy-nov-2026.xlsx",
+"C · Tenant or guest communication workflow: Build the reply routine for tenant or guest messages: a summary, a reply in the right tone, and the checks. Files: qurtuba-tenant-ac-thread.docx · qurtuba-hotel-booking-inquiry.eml",
+"D · Marketing initiative: Plan the National Day campaign: a one-page brief, three social posts and the email to tenants. Files: qurtuba-mini-project-pack.docx (the campaign brief)"
+],
+"time": null,
+"t": "c4",
+"k": "table",
+"h": "Pick one scenario.",
+"flat": "Do: Read the four rows. Ask each table to choose before lunch. · Expect: B and C are the most common picks. · A · Leasing meeting pack: Prepare the pack for next week's leasing committee: the Q3 leasing update as a short deck in the company template, and the cover email. Files: qurtuba-q3-leasing-update.docx · qurtuba-company-template.pptx · qurtuba-lease-renewal-excerpt.docx · B · Mall or hotel performance update: Write the November performance update: a checked summary and chart, and the email to the general manager. Files: qurtuba-mall-footfall-sales-2026.xlsx or qurtuba-hotel-occupancy-nov-2026.xlsx · C · Tenant or guest communication workflow: Build the reply routine for tenant or guest messages: a summary, a reply in the right tone, and the checks. Files: qurtuba-tenant-ac-thread.docx · qurtuba-hotel-booking-inquiry.eml · D · Marketing initiative: Plan the National Day campaign: a one-page brief, three social posts and the email to tenants. Files: qurtuba-mini-project-pack.docx (the campaign brief) · If the room is silent: Ask: which one is closest to your real job?"
+},
+{
+"say": null,
+"do": "Read the four points. Point to the pack: the scenario briefs and the rubric are inside.",
+"expect": "People ask how big it should be. Answer: one task.",
+"silent": "Ask: what is the smallest useful version of your task?",
+"fallback": null,
+"more": [
+"The rubric has five points, 1 to 4 each. It is for feedback, not a grade."
+],
+"time": null,
+"t": "c4",
+"k": "list",
+"h": "A result your manager can use on Monday.",
+"flat": "Do: Read the four points. Point to the pack: the scenario briefs and the rubric are inside. · Expect: People ask how big it should be. Answer: one task. · The rubric has five points, 1 to 4 each. It is for feedback, not a grade. · If the room is silent: Ask: what is the smallest useful version of your task?"
+},
+{
+"say": null,
+"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
+"expect": "Option B.",
+"silent": "ask one table to choose together, then tap their choice.",
+"fallback": null,
+"more": [],
+"time": "1 min",
+"t": "c4",
+"k": "check",
+"h": "Quick check",
+"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
+},
+{
+"say": "Your scenario, your output, your skill. Check it as if your manager reads it today.",
+"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
+"expect": "One short business output with its email, a skill (or agent) that repeats it, and the checks written down. Facts and numbers match the source pack.",
+"silent": null,
+"fallback": "If an app is not available, build the output in Copilot Chat with the uploaded files, then paste it into Word, PowerPoint or Outlook.",
+"more": [
+"Give the hint at about 43 min.",
+"Fast finishers have an extra task on the slide."
+],
+"time": "130 min work, then share",
+"t": "c4",
+"k": "task",
+"h": "Your turn 2.4: Mini Project (130 min, on your own or in pairs)",
+"flat": "130 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: One short business output with its email, a skill (or agent) that repeats it, and the checks written down. Facts and numbers match the source pack. · Give the hint at about 43 min. · Fast finishers have an extra task on the slide. · Fallback: If an app is not available, build the output in Copilot Chat with the uploaded files, then paste it into Word, PowerPoint or Outlook. · Say: “Your scenario, your output, your skill. Check it as if your manager reads it today.”"
+},
+{
+"say": null,
+"do": "Start the timer. Walk the room: every 15 minutes, visit each table.",
+"expect": "Most pairs finish the output first and the skill last.",
+"silent": "Ask a quiet pair which scenario they chose and what is stuck.",
+"fallback": "Anyone without skills builds the routine in Agent Builder.",
+"more": [
+"At 12:45, ask each pair to show you one checked number.",
+"At 13:15, ask who has saved a skill."
+],
+"time": "12:15-13:30",
+"t": "c4",
+"k": "timer",
+"h": "Build it. Check it.",
+"flat": "12:15-13:30. · Do: Start the timer. Walk the room: every 15 minutes, visit each table. · Expect: Most pairs finish the output first and the skill last. · At 12:45, ask each pair to show you one checked number. · At 13:15, ask who has saved a skill. · If the room is silent: Ask a quiet pair which scenario they chose and what is stuck. · Fallback: Anyone without skills builds the routine in Agent Builder."
+},
+{
+"say": null,
+"do": "Start the timer. Pairs swap laptops with their neighbors.",
+"expect": "Each pair finds at least one missing check.",
+"silent": "Ask a pair what their neighbor's skill got wrong.",
+"fallback": "If a skill does not run on another laptop, the pair reads its instructions aloud instead.",
+"more": [],
+"time": "13:40-13:55",
+"t": "c4",
+"k": "timer",
+"h": "Swap, test, improve.",
+"flat": "13:40-13:55. · Do: Start the timer. Pairs swap laptops with their neighbors. · Expect: Each pair finds at least one missing check. · If the room is silent: Ask a pair what their neighbor's skill got wrong. · Fallback: If a skill does not run on another laptop, the pair reads its instructions aloud instead."
+},
+{
+"say": null,
+"do": "Ask for volunteers. Then pick people so all four scenarios are shown.",
+"expect": "Two or three volunteers; pick the rest.",
+"silent": "Pick a pair you saw finish a skill.",
+"fallback": null,
+"more": [
+"Keep each demo to five minutes: three to show, two for feedback."
+],
+"time": "13:55-14:20",
+"t": "c5",
+"k": "rule",
+"h": "Five demos. Five minutes each.",
+"flat": "13:55-14:20. · Do: Ask for volunteers. Then pick people so all four scenarios are shown. · Expect: Two or three volunteers; pick the rest. · Keep each demo to five minutes: three to show, two for feedback. · If the room is silent: Pick a pair you saw finish a skill."
+},
+{
+"say": null,
+"do": "Give one strength and one improvement per demo, using these five points.",
+"expect": "Accuracy and handling are where most feedback lands.",
+"silent": "Ask the room to score one point together.",
+"fallback": null,
+"more": [
+"Relevance: The output solves the business need in the scenario.",
+"Prompt clarity: Goal, context, source and expectations are clear; the skill can be reused.",
+"Accuracy: Every fact and number matches the source pack.",
+"Quality: The output is clear, well structured and ready after a final check.",
+"Responsible handling: No personal data beyond the task; the checks are written down."
+],
+"time": null,
+"t": "c5",
+"k": "list",
+"h": "Five points. One to four each.",
+"flat": "Do: Give one strength and one improvement per demo, using these five points. · Expect: Accuracy and handling are where most feedback lands. · Relevance: The output solves the business need in the scenario. · Prompt clarity: Goal, context, source and expectations are clear; the skill can be reused. · Accuracy: Every fact and number matches the source pack. · Quality: The output is clear, well structured and ready after a final check. · Responsible handling: No personal data beyond the task; the checks are written down. · If the room is silent: Ask the room to score one point together."
+},
+{
+"say": null,
+"do": "Run the timer for the whole demo round. Thank each presenter by name.",
+"expect": "Five demos that cover A, B, C and D.",
+"silent": "Show your own model output for the missing scenario.",
+"fallback": "If time runs short, take three demos and name the missing scenarios.",
+"more": [],
+"time": "25 min",
+"t": "c5",
+"k": "timer",
+"h": "Show the need, then the result.",
+"flat": "25 min. · Do: Run the timer for the whole demo round. Thank each presenter by name. · Expect: Five demos that cover A, B, C and D. · If the room is silent: Show your own model output for the missing scenario. · Fallback: If time runs short, take three demos and name the missing scenarios."
+},
+{
+"say": null,
+"do": "Ask everyone to write the four lines on the take-home guide.",
+"expect": "Weekly reports and replies lead.",
+"silent": "Share your own next step first.",
+"fallback": null,
+"more": [],
+"time": "14:20-14:35",
+"t": "c6",
+"k": "list",
+"h": "One routine. Next week.",
+"flat": "14:20-14:35. · Do: Ask everyone to write the four lines on the take-home guide. · Expect: Weekly reports and replies lead. · If the room is silent: Share your own next step first."
+},
+{
+"say": null,
+"do": "Start the timer. After it ends, ask two people to share.",
+"expect": "Short, real routines from different departments.",
+"silent": "Ask the person nearest you to share theirs.",
+"fallback": null,
+"more": [],
+"time": "5 min",
+"t": "c6",
+"k": "timer",
+"h": "Write it down. Share one.",
+"flat": "5 min. · Do: Start the timer. After it ends, ask two people to share. · Expect: Short, real routines from different departments. · If the room is silent: Ask the person nearest you to share theirs."
+},
+{
+"say": null,
+"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
+"expect": "Option B.",
+"silent": "ask one table to choose together, then tap their choice.",
+"fallback": null,
+"more": [],
+"time": "1 min",
+"t": "c6",
+"k": "check",
+"h": "Quick check",
+"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
+},
+{
+"say": "Thank you for two strong days.",
+"do": "Ask two people what they will use first at work.",
+"expect": null,
+"silent": "say what you will use yourself first.",
+"fallback": null,
+"more": [
+"Point to the take-home guide, the cheat sheet and the safe-use card on the website."
+],
+"time": null,
+"t": "c6",
+"k": "wrap",
+"h": "Day wrap-up",
+"flat": "Do: Ask two people what they will use first at work. · Point to the take-home guide, the cheat sheet and the safe-use card on the website. · If the room is silent: say what you will use yourself first. · Say: “Thank you for two strong days.”"
+},
+{
+"say": "Answer honestly. If you are not sure, pick your best guess. This measures the workshop, not you.",
+"do": "Phones only. No notes, no search, no AI. It is not graded.",
+"expect": null,
+"silent": null,
+"fallback": "read out the short link (/post) if a phone cannot scan.",
+"more": [
+"Leave the slide up. Code 1 is the MAP test; code 2 is the final survey, right after it.",
+"Check the response count in the portal before you move on."
+],
+"time": "10 min",
+"t": "c6",
+"k": "map",
+"h": "MAP test (after) and the final survey",
+"flat": "10 min. · Do: Phones only. No notes, no search, no AI. It is not graded. · Leave the slide up. Code 1 is the MAP test; code 2 is the final survey, right after it. · Check the response count in the portal before you move on. · Fallback: read out the short link (/post) if a phone cannot scan. · Say: “Answer honestly. If you are not sure, pick your best guess. This measures the workshop, not you.”"
+},
+{
+"say": "Pick one routine and turn it into a skill this week.",
+"do": "Recap the two days in one line.",
+"expect": null,
+"silent": null,
+"fallback": null,
+"more": [
+"Point to the take-home guide and the safe-use card on the workshop site."
+],
+"time": "last 5 min",
+"t": "close",
+"k": "close",
+"h": "Close",
+"flat": "last 5 min. · Do: Recap the two days in one line. · Point to the take-home guide and the safe-use card on the workshop site. · Say: “Pick one routine and turn it into a skill this week.”"
+}
+]

@@ -1,0 +1,862 @@
+{
+ "name": "CODED × Mabanee Microsoft Copilot for Beginners: MAP Test POST (Day 2)",
+ "description": "MAP Skills Test for CODED × Mabanee \"Microsoft Copilot for Beginners\", 2 days, Wed 2 and Thu 3 December 2026, 09:00-15:00. Day 1: Clearer communication and everyday analysis · Day 2: From information to a practical work solution. POST sitting: Day 2 · Thu 3 Dec · 14:35, before the final satisfaction survey. The PRE sitting (Day 1 · Wed 2 Dec · 09:10) has the identical questions. Part 1: 7 confidence self-ratings (never scored). Part 2: 13 knowledge questions (Day 1: 8, Day 2: 5). About 10 minutes. Not graded. Answer key: 1 b · 2 c · 3 c · 4 a · 5 d · 6 b · 7 c · 8 c · 9 a · 10 b · 11 b · 12 b · 13 d.",
+ "audience": "teacher_student",
+ "isAnonymous": false,
+ "folderId": "5a8bdac9-9744-4656-9fc6-2941fc2e91ab",
+ "sections": [
+  {
+   "id": "s_1",
+   "title": {
+    "en": "Before you start",
+    "ar": "قبل أن تبدأ"
+   },
+   "description": {
+    "en": "Please read this, then give us your name, work email and department so that we can match your two sittings.",
+    "ar": "يُرجى قراءة ما يلي، ثم تزويدنا باسمك وبريدك الإلكتروني للعمل والإدارة التي تعمل بها لكي نطابق بين محاولتيك."
+   },
+   "order": 0
+  },
+  {
+   "id": "s_2",
+   "title": {
+    "en": "Part 1: Confidence",
+    "ar": "الجزء 1: الثقة"
+   },
+   "description": {
+    "en": "Rate each statement 1 to 5. 1 = No idea / never done it. 3 = Could attempt with help. 5 = Could do it confidently on my own. There are no right answers here.",
+    "ar": "قيّم كل عبارة من 1 إلى 5. 1 = لا أعرف / لم أفعله من قبل. 3 = أستطيع المحاولة بمساعدة. 5 = أستطيع فعله بثقة وحدي. لا توجد إجابات صحيحة هنا."
+   },
+   "order": 1
+  },
+  {
+   "id": "s_3",
+   "title": {
+    "en": "Part 2: Day 1, Clearer communication and everyday analysis",
+    "ar": "الجزء 2: اليوم 1، تواصل أوضح وتحليل يومي"
+   },
+   "description": {
+    "en": "Eight questions. Choose the one best answer.",
+    "ar": "ثمانية أسئلة. اختر أفضل إجابة واحدة."
+   },
+   "order": 2
+  },
+  {
+   "id": "s_4",
+   "title": {
+    "en": "Part 2: Day 2, From information to a practical work solution",
+    "ar": "الجزء 2: اليوم 2، من المعلومات إلى حل عملي"
+   },
+   "description": {
+    "en": "Five questions. Choose the one best answer.",
+    "ar": "خمسة أسئلة. اختر أفضل إجابة واحدة."
+   },
+   "order": 3
+  }
+ ],
+ "questions": [
+  {
+   "id": "q_intro",
+   "type": "statement",
+   "label": {
+    "en": "This short test has 13 knowledge questions and takes about 10 minutes. Work alone, and do not use an AI tool or search. If you are not sure, choose the answer you think is most likely; there is no penalty for a wrong answer. You take this same test at the start of Day 1 and at the end of Day 2.",
+    "ar": "يتضمن هذا الاختبار القصير 13 سؤالاً معرفياً ويستغرق نحو 10 دقائق. اعمل بمفردك، ولا تستخدم أي أداة ذكاء اصطناعي أو محرك بحث. إذا لم تكن متأكداً، فاختر الإجابة التي تراها الأرجح؛ لا توجد عقوبة على الإجابة الخاطئة. ستؤدي هذا الاختبار نفسه في بداية اليوم 1 وفي نهاية اليوم 2."
+   },
+   "required": false,
+   "sectionId": "s_1",
+   "order": 1
+  },
+  {
+   "id": "q_name",
+   "type": "text",
+   "label": {
+    "en": "Your full name",
+    "ar": "اسمك الكامل"
+   },
+   "required": true,
+   "sectionId": "s_1",
+   "order": 2
+  },
+  {
+   "id": "q_email",
+   "type": "email",
+   "label": {
+    "en": "Your work email. We use it only to match your two sittings.",
+    "ar": "بريدك الإلكتروني للعمل. نستخدمه فقط لمطابقة محاولتيك."
+   },
+   "required": true,
+   "sectionId": "s_1",
+   "order": 3
+  },
+  {
+   "id": "q_dept",
+   "type": "text",
+   "label": {
+    "en": "Your department",
+    "ar": "الإدارة التي تعمل بها"
+   },
+   "required": true,
+   "sectionId": "s_1",
+   "order": 4
+  },
+  {
+   "id": "q_r1",
+   "type": "scale",
+   "label": {
+    "en": "I can write and refine a prompt with a goal, context, source and expectations.",
+    "ar": "أستطيع كتابة طلب (prompt) وتحسينه بتحديد الهدف والسياق والمصدر والتوقعات."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 5
+  },
+  {
+   "id": "q_r2",
+   "type": "scale",
+   "label": {
+    "en": "I can summarize a document or an email thread with Copilot and check it against the source.",
+    "ar": "أستطيع تلخيص مستند أو سلسلة رسائل بريد إلكتروني باستخدام Copilot ومراجعة الملخص مقابل المصدر."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 6
+  },
+  {
+   "id": "q_r3",
+   "type": "scale",
+   "label": {
+    "en": "I can produce a useful draft in Word and a reply in Outlook in the right tone.",
+    "ar": "أستطيع إعداد مسودة مفيدة في Word ورد في Outlook بالأسلوب المناسب."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 7
+  },
+  {
+   "id": "q_r4",
+   "type": "scale",
+   "label": {
+    "en": "I can analyze a small operational table in Excel with Copilot and state one checked observation.",
+    "ar": "أستطيع تحليل جدول تشغيلي صغير في Excel باستخدام Copilot وتقديم ملاحظة واحدة تم التحقق منها."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 8
+  },
+  {
+   "id": "q_r5",
+   "type": "scale",
+   "label": {
+    "en": "I can create and improve a short presentation from reviewed information.",
+    "ar": "أستطيع إنشاء عرض تقديمي قصير وتحسينه من معلومات تمت مراجعتها."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 9
+  },
+  {
+   "id": "q_r6",
+   "type": "scale",
+   "label": {
+    "en": "I can turn a routine into a Copilot skill and move checked output across Microsoft 365 apps.",
+    "ar": "أستطيع تحويل مهمة متكررة إلى مهارة (skill) في Copilot ونقل النتائج التي تم التحقق منها بين تطبيقات Microsoft 365."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 10
+  },
+  {
+   "id": "q_r7",
+   "type": "scale",
+   "label": {
+    "en": "I can apply data-handling and human-review checks before anything leaves my hands.",
+    "ar": "أستطيع تطبيق ضوابط التعامل مع البيانات والمراجعة البشرية قبل أن يخرج أي شيء من يدي."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 11
+  },
+  {
+   "id": "q_1",
+   "type": "select",
+   "label": {
+    "en": "1. When Copilot answers you, what is it doing?",
+    "ar": "1. عندما يجيبك Copilot، ماذا يفعل؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Looking up the answer in a checked list of facts",
+      "ar": "يبحث عن الإجابة في قائمة حقائق تم التحقق منها"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "Predicting likely words from patterns and your content",
+      "ar": "يتنبأ بالكلمات المرجّحة من الأنماط ومن محتواك"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Searching only the public internet for each answer",
+      "ar": "يبحث في الإنترنت العام فقط عن كل إجابة"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Copying an answer that a Microsoft employee wrote down earlier",
+      "ar": "ينسخ إجابة كتبها موظف في مايكروسوفت من قبل"
+     }
+    }
+   ],
+   "order": 12
+  },
+  {
+   "id": "q_2",
+   "type": "select",
+   "label": {
+    "en": "2. Fahad asks a public chatbot for Qurtuba Gate's parking fee. It gives a confident, wrong answer. What is this called?",
+    "ar": "2. يسأل فهد روبوت محادثة عاماً عن رسوم مواقف قرطبة غيت، فيعطيه إجابة واثقة لكنها خاطئة. ماذا يُسمّى هذا؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "A sync error between two apps on his laptop",
+      "ar": "خطأ في المزامنة بين تطبيقين على جهازه"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "A problem with his account permissions",
+      "ar": "مشكلة في صلاحيات حسابه"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "A hallucination: a fluent but false answer",
+      "ar": "هلوسة: إجابة سلسة لكنها خاطئة"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "A slow or delayed response from the server",
+      "ar": "استجابة بطيئة أو متأخرة من الخادم"
+     }
+    }
+   ],
+   "order": 13
+  },
+  {
+   "id": "q_3",
+   "type": "select",
+   "label": {
+    "en": "3. When Copilot uses your work content, which files can it draw on?",
+    "ar": "3. عندما يستخدم Copilot محتوى عملك، ما الملفات التي يمكنه الاعتماد عليها؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Any file in the company, whoever owns or saved it",
+      "ar": "أي ملف في الشركة بغض النظر عن مالكه"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "Every email sent inside your department",
+      "ar": "كل رسالة بريد داخل إدارتك"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Only content you already have permission to open",
+      "ar": "المحتوى الذي لديك صلاحية فتحه فقط"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Only the pages it finds on the public web",
+      "ar": "الصفحات التي يجدها على الإنترنت العام فقط"
+     }
+    }
+   ],
+   "order": 14
+  },
+  {
+   "id": "q_4",
+   "type": "select",
+   "label": {
+    "en": "4. Under Enterprise Data Protection, what happens to your prompts and company data?",
+    "ar": "4. في إطار حماية بيانات المؤسسات (Enterprise Data Protection)، ماذا يحدث لطلباتك وبيانات شركتك؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "They stay in your organization's tenant and do not train the model",
+      "ar": "تبقى داخل بيئة مؤسستك ولا تُستخدم لتدريب النموذج"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "They are shared to help train Microsoft's public AI models",
+      "ar": "تُشارك للمساعدة في تدريب نماذج مايكروسوفت العامة"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Other Microsoft customers can search for them and read them",
+      "ar": "يستطيع عملاء مايكروسوفت الآخرون البحث عنها وقراءتها"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "They are saved only on your laptop and never in the cloud",
+      "ar": "تُحفظ على جهازك فقط ولا تُحفظ في السحابة أبداً"
+     }
+    }
+   ],
+   "order": 15
+  },
+  {
+   "id": "q_5",
+   "type": "select",
+   "label": {
+    "en": "5. You ask Copilot to “summarize the parking update”, and it summarizes the wrong document. Which element of the prompt was missing?",
+    "ar": "5. تطلب من Copilot «لخّص تحديث المواقف»، فيلخّص المستند الخطأ. أي عنصر كان ناقصاً في الطلب؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Goal",
+      "ar": "الهدف"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "Context",
+      "ar": "السياق"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Expectations",
+      "ar": "التوقعات"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Source",
+      "ar": "المصدر"
+     }
+    }
+   ],
+   "order": 16
+  },
+  {
+   "id": "q_6",
+   "type": "select",
+   "label": {
+    "en": "6. Copilot's draft of the parking notice is close, but too long and too formal. What is the best next step?",
+    "ar": "6. مسودة Copilot لإشعار المواقف قريبة من المطلوب، لكنها طويلة ورسمية جداً. ما أفضل خطوة تالية؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Start again with a completely new prompt",
+      "ar": "البدء من جديد بطلب مختلف تماماً"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "Ask it to make the draft shorter and warmer",
+      "ar": "أن تطلب منه جعل المسودة أقصر وأكثر ودّاً"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Send it as it is, because Copilot wrote it",
+      "ar": "إرسالها كما هي لأن Copilot كتبها"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Delete it and rewrite the whole notice by hand",
+      "ar": "حذفها وإعادة كتابة الإشعار كله يدوياً"
+     }
+    }
+   ],
+   "order": 17
+  },
+  {
+   "id": "q_7",
+   "type": "select",
+   "label": {
+    "en": "7. A tenant complains about a broken air conditioner, and you want Copilot's help with the reply. What should you put in the prompt?",
+    "ar": "7. يشتكي مستأجر من عطل في المكيّف، وتريد مساعدة Copilot في الرد. ماذا تضع في الطلب؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "The tenant's civil ID and contract number, for accuracy",
+      "ar": "الرقم المدني للمستأجر ورقم العقد من أجل الدقة"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "The full tenant file, so Copilot has every detail",
+      "ar": "ملف المستأجر كاملاً حتى تتوفر كل التفاصيل"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "The situation and the facts the reply needs",
+      "ar": "الموقف والحقائق التي يحتاجها الرد"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Nothing: Copilot should never help with tenants",
+      "ar": "لا شيء، لأن Copilot يجب ألا يساعد مع المستأجرين"
+     }
+    }
+   ],
+   "order": 18
+  },
+  {
+   "id": "q_8",
+   "type": "select",
+   "label": {
+    "en": "8. Copilot's brief of a lease gives the renewal rent. Before it goes to the leasing committee, what do you do?",
+    "ar": "8. يذكر ملخص Copilot لعقد الإيجار قيمة الإيجار عند التجديد. قبل أن يصل إلى لجنة التأجير، ماذا تفعل؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Trust it, because Copilot read the whole lease",
+      "ar": "تثق به لأن Copilot قرأ العقد كله"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "Round it to the nearest hundred dinars first",
+      "ar": "تقرّبه إلى أقرب مئة دينار أولاً"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Check it against the rent clause in the lease",
+      "ar": "تتحقق منه مقابل بند الإيجار في العقد"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Ask Copilot again whether it is sure",
+      "ar": "تسأل Copilot مرة أخرى إن كان متأكداً"
+     }
+    }
+   ],
+   "order": 19
+  },
+  {
+   "id": "q_9",
+   "type": "select",
+   "label": {
+    "en": "9. Before you ask Copilot in Excel about the footfall data, what helps most?",
+    "ar": "9. قبل أن تسأل Copilot في Excel عن بيانات عدد الزوار، ما الذي يساعد أكثر؟"
+   },
+   "required": true,
+   "sectionId": "s_4",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Data formatted as a table, in a file saved in OneDrive",
+      "ar": "بيانات منسّقة كجدول في ملف محفوظ في OneDrive"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "The file has more than ten thousand rows of data",
+      "ar": "أن يحتوي الملف على أكثر من عشرة آلاف صف"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "The workbook is shared with the whole team first",
+      "ar": "أن يكون الملف مشاركاً مع الفريق كله أولاً"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "The sheet already has two or three charts in it",
+      "ar": "أن تحتوي الورقة على رسمين أو ثلاثة مسبقاً"
+     }
+    }
+   ],
+   "order": 20
+  },
+  {
+   "id": "q_10",
+   "type": "select",
+   "label": {
+    "en": "10. Zone C visitors rose 38% in November. Copilot says “the new café caused it”. What is this statement?",
+    "ar": "10. ارتفع عدد زوار المنطقة C بنسبة 38% في نوفمبر. يقول Copilot «المقهى الجديد هو السبب». ما هذه العبارة؟"
+   },
+   "required": true,
+   "sectionId": "s_4",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "A checked fact, because Copilot calculated it",
+      "ar": "حقيقة مؤكدة لأن Copilot حسبها"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "An assumption to check against the events list",
+      "ar": "افتراض يجب التحقق منه مقابل قائمة الفعاليات"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "A formula error that Excel will flag in red",
+      "ar": "خطأ في معادلة سيظهره Excel باللون الأحمر"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Proof that the new café should move to a bigger unit",
+      "ar": "دليل على أن المقهى الجديد يجب أن ينتقل إلى وحدة أكبر"
+     }
+    }
+   ],
+   "order": 21
+  },
+  {
+   "id": "q_11",
+   "type": "select",
+   "label": {
+    "en": "11. Copilot's Excel formula gives a total you did not expect. What do you do?",
+    "ar": "11. تعطي معادلة Copilot في Excel مجموعاً لم تتوقعه. ماذا تفعل؟"
+   },
+   "required": true,
+   "sectionId": "s_4",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Use it, because Copilot formulas are always correct",
+      "ar": "تستخدمها لأن معادلات Copilot صحيحة دائماً"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "Ask it to explain the formula, then check the data",
+      "ar": "تطلب منه شرح المعادلة ثم تتحقق من البيانات"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Delete the column and move on to the next task",
+      "ar": "تحذف العمود وتنتقل إلى المهمة التالية"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Decide that the data in the file must be wrong",
+      "ar": "تقرر أن البيانات في الملف لا بد أنها خاطئة"
+     }
+    }
+   ],
+   "order": 22
+  },
+  {
+   "id": "q_12",
+   "type": "select",
+   "label": {
+    "en": "12. You send the same hotel occupancy update every Sunday. What is the best Copilot habit?",
+    "ar": "12. ترسل تحديث نسبة إشغال الفندق نفسه كل يوم أحد. ما أفضل عادة في Copilot؟"
+   },
+   "required": true,
+   "sectionId": "s_4",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Type the same request again from memory each week",
+      "ar": "كتابة الطلب نفسه من الذاكرة كل أسبوع"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "Turn the routine into a Copilot skill and run it",
+      "ar": "تحويل المهمة إلى مهارة (skill) في Copilot وتشغيلها"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Ask a colleague to write the update for you instead",
+      "ar": "أن تطلب من زميل كتابة التحديث بدلاً منك"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Avoid Copilot for any work you do every week",
+      "ar": "تجنّب Copilot في أي عمل تكرره كل أسبوع"
+     }
+    }
+   ],
+   "order": 23
+  },
+  {
+   "id": "q_13",
+   "type": "select",
+   "label": {
+    "en": "13. Copilot drafted a letter to a tenant. Who is accountable for what is sent?",
+    "ar": "13. كتب Copilot مسودة رسالة إلى مستأجر. من المسؤول عمّا يُرسل؟"
+   },
+   "required": true,
+   "sectionId": "s_4",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Microsoft, because it built Copilot",
+      "ar": "مايكروسوفت لأنها صنعت Copilot"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "Copilot, because it wrote the draft",
+      "ar": "Copilot لأنه كتب المسودة"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "The IT team, because they set it up",
+      "ar": "فريق تقنية المعلومات لأنه أعدّه"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "You, the person who reviews and sends it",
+      "ar": "أنت، الشخص الذي يراجعها ويرسلها"
+     }
+    }
+   ],
+   "order": 24
+  }
+ ],
+ "_update": {
+  "brandingTitle": {
+   "en": "Microsoft Copilot for Beginners · MAP Test POST (Day 2)",
+   "ar": "مايكروسوفت Copilot للمبتدئين · اختبار MAP: البعدي (اليوم 2)"
+  },
+  "brandingSubtitle": {
+   "en": "CODED × Mabanee",
+   "ar": "CODED × مباني"
+  },
+  "clientName": "Mabanee",
+  "cohortName": "MABCP-Dec/Dec-26",
+  "slug": "coded-mabanee-microsoft-copilot-for-beginners-map-test-post-day-2"
+ }
+}
